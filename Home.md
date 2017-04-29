@@ -28,7 +28,7 @@ Additionally, there is a utility Polygon class which allows for quick generation
 
     polygons.add(Polygon
                     .generate(0, 0, 0.075f, 8)
-                    .scale(1, 2f)
+                    .scale(1, 2)
                     .tag("cursor")
                     .rotate(90)); 
 
